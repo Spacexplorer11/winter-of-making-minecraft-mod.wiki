@@ -3,7 +3,14 @@ I add 2 items to the game, one which is intended to be used by the player and on
 
 ---
 1. Snowflake **(Mod currency - for player use)** - This is a custom hand-drawn item which is used for purchasing.  
-It can be accessed via the **fisherman, wandering trader, or crafting**.   
+It can be accessed via the **fisherman, wandering trader, or crafting**.  
+
+<details>
+  <summary>Crafting recipe</summary>
+ <img src="https://github.com/user-attachments/assets/48ba82d6-8b53-42a7-a196-66f4cfebd6f3" alt="snowflake-crafting-recipe-gif">
+<p>It's just one blue ice, shapeless for one snowflake.</p>
+</details> 
+ 
 It's prices are:
 - Fisherman - **10** emeralds for **16** snowflakes
 - Wandering Trader (common item) - **9** emeralds for **16** snowflakes
