@@ -5,6 +5,7 @@ I add 2 items to the game, one which is intended to be used by the player and on
 1. Snowflake **(Mod currency - for player use)** - This is a custom hand-drawn item which is used for purchasing.  
 It can be accessed via the **fisherman, wandering trader, or crafting**.  
 
+<img width="264" height="264" alt="image-removebg-preview" src="https://github.com/user-attachments/assets/21a4e7f5-192c-47a6-8b80-68c69599c265" />
 <details>
   <summary>Crafting recipe</summary>
  <img src="https://github.com/user-attachments/assets/48ba82d6-8b53-42a7-a196-66f4cfebd6f3" alt="snowflake-crafting-recipe-gif">
