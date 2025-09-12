@@ -4,7 +4,7 @@ Here we put information such as the shop items, what they do and any custom item
 I believe documentation is important but I don't wanna write it because that's a pain to do :(  
 But I'll do it, just for you
 
-### Shop Items
+### [Shop Items](https://github.com/Spacexplorer11/winter-of-making-minecraft-mod/wiki/Shop-Items)
 
 ### Custom Items
 
