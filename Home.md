@@ -6,7 +6,7 @@ But I'll do it, just for you
 
 ### [Shop Items](https://github.com/Spacexplorer11/winter-of-making-minecraft-mod/wiki/Shop-Items)
 
-### Custom Items
+### [Custom Items](https://github.com/Spacexplorer11/winter-of-making-minecraft-mod/wiki/Custom-Items)
 
 ### Easter Eggs?
 I am NOT revealing any easter eggs explicitly but I'd like to assure you there is one
